@@ -1,0 +1,26 @@
+# Ignore everything by default so this repo only tracks skill packages.
+*
+
+# Allow traversal into skill directories.
+!*/
+
+# Repository files.
+!.gitignore
+
+# Cursor skill entrypoints and supporting files.
+!**/SKILL.md
+!**/*.md
+!**/*.py
+!**/*.json
+!**/*.yaml
+!**/*.yml
+!**/*.toml
+!**/*.sh
+
+# Common skill assets.
+!**/*.png
+!**/*.jpg
+!**/*.jpeg
+!**/*.gif
+!**/*.webp
+!**/*.svg
